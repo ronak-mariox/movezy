@@ -1,0 +1,578 @@
+Launching lib\main.dart on moto g04 in debug mode...
+Running Gradle task 'assembleDebug'...                          
+WARNING: Your Android app project: app located at: C:\Users\rajee\OneDrive\Desktop\Moveiz_project\movezy_user_app-main\android\app\build.gradle.kts
+applies the Kotlin Gradle Plugin, which will cause build failures in future versions of Flutter.
+Please migrate your app to Built-in Kotlin using this guide: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-app-developers
+
+WARNING: Your app uses the following plugins that apply Kotlin Gradle Plugin (KGP): firebase_core, shared_preferences_android
+Future versions of Flutter will fail to build if your app uses plugins that apply KGP.
+
+Please check the changelogs of these plugins and upgrade to a version that supports Built-in Kotlin.
+If no such version exists, report the issue to the plugin. If necessary, here is a guide on filing
+an issue against a plugin: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-app-developers#report-incompatible-kotlin-gradle-plugin-usage-to-plugin-authors
+
+If you are a plugin author, please migrate your plugin to Built-in Kotlin using this guide: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-plugin-authors
+Running Gradle task 'assembleDebug'...                             65.0s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...           7.5s
+D/FlutterJNI(28457): Beginning load of flutter...
+D/FlutterJNI(28457): flutter (null) was loaded normally!
+I/flutter (28457): [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(74)] Using the Impeller rendering backend (Vulkan).
+D/FlutterGeolocator(28457): Attaching Geolocator to activity
+D/FlutterRenderer(28457): Width is zero. 0,0
+W/CheckTime(28457): App running slow: Executing activity onCreate took 2915ms
+D/CompatibilityChangeReporter(28457): Compat change id reported: 237531167; UID 10357; state: DISABLED
+W/OpenGLRenderer(28457): Unknown dataspace 0
+Syncing files to device moto g04...                             
+I/Choreographer(28457): Skipped 315 frames!  The application may be doing too much work on its main thread.
+D/FlutterRenderer(28457): Width is zero. 0,0
+I/co.movezy.app(28457): Compiler allocated 4750KB to compile void android.view.ViewRootImpl.performTraversals()
+D/FlutterJNI(28457): Sending viewport metrics to the engine.
+W/libc    (28457): Access denied finding property "persist.vendor.gpu.fbc"
+I/mali_gralloc(28457): SPRD: get persist.vendor.gpu.fbc 1
+E/mali_gralloc(28457): Requested R8 format is not supported with this allocator. R8 format is only supported with the AIDL allocator
+E/mali_gralloc(28457): ERROR: Unrecognized and/or unsupported format 0x38 and usage 0xb00
+E/mali_gralloc(28457): ERROR: Format allocation info not found for format: 3b
+E/mali_gralloc(28457): ERROR: Format allocation info not found for format: 0
+E/mali_gralloc(28457): Invalid base format! req_base_format = 0x0, req_format = 0x3b
+E/mali_gralloc(28457): ERROR: Unrecognized and/or unsupported format 0x3b and usage 0xb00
+E/mali_gralloc(28457): Requested R8 format is not supported with this allocator. R8 format is only supported with the AIDL allocator
+E/mali_gralloc(28457): ERROR: Unrecognized and/or unsupported format 0x38 and usage 0xb00
+E/mali_gralloc(28457): ERROR: Format allocation info not found for format: 3b
+E/mali_gralloc(28457): ERROR: Format allocation info not found for format: 0
+E/mali_gralloc(28457): Invalid base format! req_base_format = 0x0, req_format = 0x3b
+E/mali_gralloc(28457): ERROR: Unrecognized and/or unsupported format 0x3b and usage 0xb00
+D/mali_gralloc(28457): register: id=269000007ba, handle=0xb4000075d96c0510, importpid=-1, gRegisteredHandles=0
+D/mali_gralloc(28457): register: id=269000007bb, handle=0xb4000075d96c2370, importpid=-1, gRegisteredHandles=1
+D/mali_gralloc(28457): register: id=269000007bc, handle=0xb4000075d96c2250, importpid=-1, gRegisteredHandles=2
+D/mali_gralloc(28457): register: id=269000007bd, handle=0xb4000075d96c0bd0, importpid=-1, gRegisteredHandles=3
+D/mali_gralloc(28457): register: id=269000007be, handle=0xb4000075d96c0750, importpid=-1, gRegisteredHandles=4
+D/FlutterGeolocator(28457): Creating service.
+D/FlutterGeolocator(28457): Binding to location service.
+D/FlutterGeolocator(28457): Geolocator foreground service connected
+D/FlutterGeolocator(28457): Initializing Geolocator services
+D/FlutterGeolocator(28457): Flutter engine connected. Connected engine count 1
+Syncing files to device moto g04...                                350ms
+
+Flutter run key commands.
+r Hot reload. 
+R Hot restart.
+h List all available interactive commands.
+d Detach (terminate "flutter run" but leave application running).
+c Clear the screen
+q Quit (terminate the application on the device).
+
+A Dart VM Service on moto g04 is available at: http://127.0.0.1:52840/XfYpdM9qGeQ=/
+The Flutter DevTools debugger and profiler on moto g04 is available at: http://127.0.0.1:52840/XfYpdM9qGeQ=/devtools/?uri=ws://127.0.0.1:52840/XfYpdM9qGeQ=/ws
+D/FlutterJNI(28457): Sending viewport metrics to the engine.
+I/Choreographer(28457): Skipped 169 frames!  The application may be doing too much work on its main thread.
+D/mali_gralloc(28457): register: id=269000007bf, handle=0xb4000075d96ebe90, importpid=-1, gRegisteredHandles=5
+I/OpenGLRenderer(28457): Davey! duration=1904ms; Flags=1, FrameTimelineVsyncId=3834970, IntendedVsync=11280295117082, Vsync=11282173404545, InputEventId=0, HandleInputStart=11282183124506, AnimationStart=11282183126852, PerformTraversalsStart=11282183127929, DrawStart=11282185633622, FrameDeadline=11280316339304, FrameInterval=11282182724545, FrameStartTime=11114127, SyncQueued=11282186995045, SyncStart=11282187329660, IssueDrawCommandsStart=11282189044468, SwapBuffers=11282198944122, FrameCompleted=11282200137699, DequeueBufferDuration=2304346, QueueBufferDuration=975961, GpuCompleted=11282199604314, SwapBuffersCompleted=11282200137699, DisplayPresentTime=0, CommandSubmissionCompleted=11282198944122, 
+D/FlutterJNI(28457): Sending viewport metrics to the engine.
+D/mali_gralloc(28457): register: id=269000007c0, handle=0xb4000075d96ed750, importpid=-1, gRegisteredHandles=6
+I/UnionManagerComponentFactory(28457): get UniApiImpl sClassLoader
+I/flutter (28457): ProfileApiService - Fetching user profile
+I/flutter (28457): [HomeAPI] GET http://127.0.0.1:9050/v1/api/home
+I/flutter (28457): [Home] Fetching wallet balance...
+I/co.movezy.app(28457): Background concurrent mark compact GC freed 5382KB AllocSpace bytes, 11(220KB) LOS objects, 85% free, 4312KB/28MB, paused 308us,2.684ms total 178.800ms
+D/ProfileInstaller(28457): Installing profile for co.movezy.app
+I/flutter (28457): ProfileApiService - Response status: 200
+I/flutter (28457): [Home] Wallet balance fetched: 0.0
+I/flutter (28457): [HomeAPI] Status: 200
+I/flutter (28457): [HomeAPI] Loaded 4 vehicles, 0 promos
+I/flutter (28457): [Home] _initData complete — walletBal=0.0, vehicles=4, hasGst=false
+I/PlatformViewsChannel(28457): Using legacy platform view rendering strategy.
+D/MapsInitializer(28457): preferredRenderer: null
+D/zzcc    (28457): preferredRenderer: null
+I/zzcc    (28457): Making Creator dynamically
+I/DynamiteModule(28457): Considering local module com.google.android.gms.maps_core_dynamite:0 and remote module com.google.android.gms.maps_core_dynamite:264320700
+I/DynamiteModule(28457): Selected remote version of com.google.android.gms.maps_core_dynamite, version >= 264320700
+V/DynamiteModule(28457): Dynamite loader version >= 2, using loadModule2NoCrashUtils
+W/System  (28457): ClassLoader referenced unknown path: 
+D/nativeloader(28457): Configuring clns-6 for other apk . target_sdk_version=37, uses_libraries=, library_path=/data/app/~~BwntPq1PmQcsibKBNmTQcA==/com.google.android.gms-VCEnXREUeraWjE1mHxlTIA==/lib/arm64:/data/app/~~BwntPq1PmQcsibKBNmTQcA==/com.google.android.gms-VCEnXREUeraWjE1mHxlTIA==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+D/zzcc    (28457): early loading native code
+I/co.movezy.app(28457): hiddenapi: Accessing hidden method Ldalvik/system/VMStack;->getStackClass2()Ljava/lang/Class; (runtime_flags=0, domain=core-platform, api=unsupported) from Lm140/hep; (domain=app, TargetSdkVersion=36) using reflection: allowed
+D/nativeloader(28457): Configuring clns-7 for other apk . target_sdk_version=36, uses_libraries=ALL, library_path=/data/user_de/0/com.google.android.gms/app_chimera/m/0000027a/dl-MapsCoreDynamite.integ_264320700100400.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand
+D/nativeloader(28457): Load /data/user_de/0/com.google.android.gms/app_chimera/m/0000027a/dl-MapsCoreDynamite.integ_264320700100400.apk!/lib/arm64-v8a/libgmm-jni.so using isolated ns clns-7 (caller=/data/user_de/0/com.google.android.gms/app_chimera/m/0000027a/dl-MapsCoreDynamite.integ_264320700100400.apk!classes2.dex): ok
+I/native  (28457): I0000 00:00:1796036367.342799   28457 jni_init.cc:38] Initializing JNI...
+I/Google Android Maps SDK(28457): Google Play services client version: 20000000
+D/br      (28457): SDK type: 1, version: 264320700
+D/hr      (28457): maps_core_dynamite module version in use (0 represents standalone library): 264320700
+D/hr      (28457): Added event: 109
+D/hr      (28457): Added event: 112
+D/MapsInitializer(28457): loadedRenderer: LATEST
+D/zzcc    (28457): preferredRenderer: null
+D/br      (28457): SDK type: 1, version: 264320700
+I/Google Android Maps SDK(28457): Google Play services package version: 264531029
+I/Google Android Maps SDK(28457): Google Play services maps renderer version(maps_core): 264320700
+E/GoogleApiManager(28457): Failed to get service from broker. 
+E/GoogleApiManager(28457): java.lang.SecurityException: Unknown calling package name 'com.google.android.gms'.
+E/GoogleApiManager(28457): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3078)
+E/GoogleApiManager(28457): 	at android.os.Parcel.createException(Parcel.java:3062)
+E/GoogleApiManager(28457): 	at android.os.Parcel.readException(Parcel.java:3045)
+E/GoogleApiManager(28457): 	at android.os.Parcel.readException(Parcel.java:2987)
+E/GoogleApiManager(28457): 	at com.google.android.gms.common.internal.BaseGmsClient.q(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:197)
+E/GoogleApiManager(28457): 	at m140.crb.run(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:41)
+E/GoogleApiManager(28457): 	at android.os.Handler.handleCallback(Handler.java:958)
+E/GoogleApiManager(28457): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+E/GoogleApiManager(28457): 	at android.os.Looper.loopOnce(Looper.java:205)
+E/GoogleApiManager(28457): 	at android.os.Looper.loop(Looper.java:294)
+E/GoogleApiManager(28457): 	at android.os.HandlerThread.run(HandlerThread.java:67)
+W/GoogleApiManager(28457): Not showing notification since connectionResult is not user-facing: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null, errorResolutionInfo=null}
+D/br      (28457): SDK type: 1, version: 264320700
+D/dh      (28457): about to start loading native library asynchronously
+W/FlagStore(28457): Unable to update local snapshot for com.google.android.gms.maps#com.google.android.gms, may result in stale flags.
+W/FlagStore(28457): java.util.concurrent.ExecutionException: m140.gam: 17: 17: API: Phenotype.API is not available on this device. Connection failed with: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null, errorResolutionInfo=null}
+W/FlagStore(28457): 	at m140.hpa.i(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:21)
+W/FlagStore(28457): 	at m140.hpb.s(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:23)
+W/FlagStore(28457): 	at m140.hpa.get(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:394)
+W/FlagStore(28457): 	at m140.hry.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:2)
+W/FlagStore(28457): 	at m140.hqr.i(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:10)
+W/FlagStore(28457): 	at m140.gcz.c(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:1)
+W/FlagStore(28457): 	at m140.gck.run(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:5)
+W/FlagStore(28457): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+W/FlagStore(28457): 	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+W/FlagStore(28457): 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:323)
+W/FlagStore(28457): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+W/FlagStore(28457): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+W/FlagStore(28457): 	at java.lang.Thread.run(Thread.java:1571)
+W/FlagStore(28457): Caused by: m140.gam: 17: 17: API: Phenotype.API is not available on this device. Connection failed with: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null, errorResolutionInfo=null}
+W/FlagStore(28457): 	at m140.gao.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:13)
+W/FlagStore(28457): 	at m140.hox.e(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:3)
+W/FlagStore(28457): 	at m140.hoz.run(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:126)
+W/FlagStore(28457): 	at m140.hpw.execute(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:1)
+W/FlagStore(28457): 	at m140.hpa.h(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:1)
+W/FlagStore(28457): 	at m140.hpa.l(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:93)
+W/FlagStore(28457): 	at m140.hpa.p(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:14)
+W/FlagStore(28457): 	at m140.fxt.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:35)
+W/FlagStore(28457): 	at m140.dav.run(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:10)
+W/FlagStore(28457): 	at m140.hpw.execute(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:1)
+W/FlagStore(28457): 	at m140.daw.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:12)
+W/FlagStore(28457): 	at m140.dbh.b(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:33)
+W/FlagStore(28457): 	at m140.dbn.k(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:20)
+W/FlagStore(28457): 	at m140.dao.run(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:62)
+W/FlagStore(28457): 	at m140.hpw.execute(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:1)
+W/FlagStore(28457): 	at m140.dap.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:8)
+W/FlagStore(28457): 	at m140.dbh.b(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:33)
+W/FlagStore(28457): 	at m140.dbj.c(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:25)
+W/FlagStore(28457): 	at m140.cpz.e(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:7)
+W/FlagStore(28457): 	at m140.cqz.u(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:47)
+W/FlagStore(28457): 	at m140.cqz.f(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:10)
+W/FlagStore(28457): 	at m140.cqz.j(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:167)
+W/FlagStore(28457): 	at m140.crb.run(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:74)
+W/FlagStore(28457): 	at android.os.Handler.handleCallback(Handler.java:958)
+W/FlagStore(28457): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+W/FlagStore(28457): 	at android.os.Looper.loopOnce(Looper.java:205)
+W/FlagStore(28457): 	at android.os.Looper.loop(Looper.java:294)
+W/FlagStore(28457): 	at android.os.HandlerThread.run(HandlerThread.java:67)
+W/FlagStore(28457): Caused by: m140.cox: 17: API: Phenotype.API is not available on this device. Connection failed with: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null, errorResolutionInfo=null}
+W/FlagStore(28457): 	at m140.csj.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:13)
+W/FlagStore(28457): 	at m140.cpz.e(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:3)
+W/FlagStore(28457): 	... 9 more
+W/x       (28457): Suppressed StrictMode policy violation: StrictModeDiskReadViolation
+I/o       (28457): Using GMM server: https://clients4.google.com/glm/mmap
+W/x       (28457): Suppressed StrictMode policy violation: StrictModeDiskReadViolation
+W/x       (28457): Suppressed StrictMode policy violation: StrictModeDiskWriteViolation
+W/x       (28457): Suppressed StrictMode policy violation: StrictModeDiskReadViolation
+D/o       (28457): Using Non-null serverVersionMetadataManager to load previous metadata.
+D/CompatibilityChangeReporter(28457): Compat change id reported: 210923482; UID 10357; state: ENABLED
+D/CompatibilityChangeReporter(28457): Compat change id reported: 171228096; UID 10357; state: ENABLED
+I/ClientParamsBlocking(28457): ClientParametersBlockingReference.blockedOnMainThread: ENABLE_FEATURES for 169 ms.
+I/ClientParamsBlocking(28457): java.lang.Throwable
+I/ClientParamsBlocking(28457): 	at m140.bji.f(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:130)
+I/ClientParamsBlocking(28457): 	at m140.bji.c(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:1)
+I/ClientParamsBlocking(28457): 	at m140.bhj.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:3)
+I/ClientParamsBlocking(28457): 	at m140.bkw.b(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:9)
+I/ClientParamsBlocking(28457): 	at m140.ehk.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:148)
+I/ClientParamsBlocking(28457): 	at m140.jtt.d(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:12)
+I/ClientParamsBlocking(28457): 	at m140.jtt.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:7)
+I/ClientParamsBlocking(28457): 	at m140.efh.<init>(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:50)
+I/ClientParamsBlocking(28457): 	at m140.efi.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:78)
+I/ClientParamsBlocking(28457): 	at m140.jtt.d(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:12)
+I/ClientParamsBlocking(28457): 	at m140.jtt.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:7)
+I/ClientParamsBlocking(28457): 	at com.google.maps.api.android.lib6.phoenix.bb.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:5)
+I/ClientParamsBlocking(28457): 	at m140.jtt.d(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:12)
+I/ClientParamsBlocking(28457): 	at m140.jtt.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:7)
+I/ClientParamsBlocking(28457): 	at com.google.maps.api.android.lib6.phoenix.az.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:3)
+I/ClientParamsBlocking(28457): 	at m140.jtt.d(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:12)
+I/ClientParamsBlocking(28457): 	at m140.jtt.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:7)
+I/ClientParamsBlocking(28457): 	at com.google.maps.api.android.lib6.phoenix.be.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:3)
+I/ClientParamsBlocking(28457): 	at m140.jtt.d(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:12)
+I/ClientParamsBlocking(28457): 	at m140.jtt.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:7)
+I/ClientParamsBlocking(28457): 	at com.google.maps.api.android.lib6.impl.cj.aY(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:669)
+I/ClientParamsBlocking(28457): 	at com.google.maps.api.android.lib6.impl.eo.d(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:12)
+I/ClientParamsBlocking(28457): 	at com.google.android.gms.maps.internal.u.br(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:158)
+I/ClientParamsBlocking(28457): 	at m140.bbl.onTransact(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:21)
+I/ClientParamsBlocking(28457): 	at android.os.Binder.transact(Binder.java:1183)
+I/ClientParamsBlocking(28457): 	at com.google.android.gms.internal.maps.zza.zzc(com.google.android.gms:play-services-maps@@20.0.0:2)
+I/ClientParamsBlocking(28457): 	at com.google.android.gms.maps.internal.zzl.onCreate(com.google.android.gms:play-services-maps@@20.0.0:3)
+I/ClientParamsBlocking(28457): 	at com.google.android.gms.maps.zzah.onCreate(com.google.android.gms:play-services-maps@@20.0.0:3)
+I/ClientParamsBlocking(28457): 	at com.google.android.gms.dynamic.zac.zab(com.google.android.gms:play-services-base@@18.9.0:1)
+I/ClientParamsBlocking(28457): 	at com.google.android.gms.dynamic.zaa.onDelegateCreated(com.google.android.gms:play-services-base@@18.9.0:3)
+I/ClientParamsBlocking(28457): 	at com.google.android.gms.maps.zzai.zzb(com.google.android.gms:play-services-maps@@20.0.0:5)
+I/ClientParamsBlocking(28457): 	at com.google.android.gms.maps.zzai.createDelegate(com.google.android.gms:play-services-maps@@20.0.0:1)
+I/ClientParamsBlocking(28457): 	at com.google.android.gms.dynamic.DeferredLifecycleHelper.zaf(com.google.android.gms:play-services-base@@18.9.0:6)
+I/ClientParamsBlocking(28457): 	at com.google.android.gms.dynamic.DeferredLifecycleHelper.onCreate(com.google.android.gms:play-services-base@@18.9.0:1)
+I/ClientParamsBlocking(28457): 	at com.google.android.gms.maps.MapView.onCreate(com.google.android.gms:play-services-maps@@20.0.0:4)
+I/ClientParamsBlocking(28457): 	at io.flutter.plugins.googlemaps.GoogleMapController.onCreate(GoogleMapController.java:487)
+I/ClientParamsBlocking(28457): 	at androidx.lifecycle.DefaultLifecycleObserverAdapter.onStateChanged(DefaultLifecycleObserverAdapter.kt:24)
+I/ClientParamsBlocking(28457): 	at androidx.lifecycle.LifecycleRegistry$ObserverWithState.dispatchEvent(LifecycleRegistry.kt:322)
+I/ClientParamsBlocking(28457): 	at androidx.lifecycle.LifecycleRegistry.addObserver(LifecycleRegistry.kt:199)
+I/ClientParamsBlocking(28457): 	at io.flutter.plugins.googlemaps.GoogleMapController.init(GoogleMapController.java:196)
+I/ClientParamsBlocking(28457): 	at io.flutter.plugins.googlemaps.GoogleMapBuilder.build(GoogleMapBuilder.java:45)
+I/ClientParamsBlocking(28457): 	at io.flutter.plugins.googlemaps.GoogleMapFactory.create(GoogleMapFactory.java:56)
+I/ClientParamsBlocking(28457): 	at io.flutter.plugin.platform.PlatformViewsController.createPlatformView(PlatformViewsController.java:566)
+I/ClientParamsBlocking(28457): 	at io.flutter.plugin.platform.PlatformViewsController$1.createForTextureLayer(PlatformViewsController.java:214)
+I/ClientParamsBlocking(28457): 	at io.flutter.plugin.platform.PlatformViewsControllerDelegator.createForTextureLayer(PlatformViewsControllerDelegator.java:162)
+I/ClientParamsBlocking(28457): 	at io.flutter.embedding.engine.systemchannels.PlatformViewsChannel$1.create(PlatformViewsChannel.java:135)
+I/ClientParamsBlocking(28457): 	at io.flutter.embedding.engine.systemchannels.PlatformViewsChannel$1.onMethodCall(PlatformViewsChannel.java:55)
+I/ClientParamsBlocking(28457): 	at io.flutter.plugin.common.MethodChannel$IncomingMethodCallHandler.onMessage(MethodChannel.java:267)
+I/ClientParamsBlocking(28457): 	at io.flutter.embedding.engine.dart.DartMessenger.invokeHandler(DartMessenger.java:286)
+I/ClientParamsBlocking(28457): 	at io.flutter.embedding.engine.dart.DartMessenger.lambda$dispatchMessageToQueue$0$io-flutter-embedding-engine-dart-DartMessenger(DartMessenger.java:313)
+I/ClientParamsBlocking(28457): 	at io.flutter.embedding.engine.dart.DartMessenger$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+I/ClientParamsBlocking(28457): 	at android.os.Handler.handleCallback(Handler.java:958)
+I/ClientParamsBlocking(28457): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+I/ClientParamsBlocking(28457): 	at android.os.Looper.loopOnce(Looper.java:205)
+I/ClientParamsBlocking(28457): 	at android.os.Looper.loop(Looper.java:294)
+I/ClientParamsBlocking(28457): 	at android.app.ActivityThread.main(ActivityThread.java:8385)
+I/ClientParamsBlocking(28457): 	at java.lang.reflect.Method.invoke(Native Method)
+I/ClientParamsBlocking(28457): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:640)
+I/ClientParamsBlocking(28457): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:982)
+D/libEGL  (28457): loaded /vendor/lib64/egl/libGLES_mali.so
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/co.movezy.app(28457): JNI critical lock held for 16.716ms on Thread[66,tid=28812,Runnable,Thread*=0xb400007749922b80,peer=0x27616f8,"androidmapsapi-TilePrep_2"]
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+I/PlatformViewsController(28457): Hosting view in view hierarchy for platform view: 0
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+I/PlatformViewsController(28457): PlatformView is using SurfaceProducer backend
+D/CompatibilityChangeReporter(28457): Compat change id reported: 236825255; UID 10357; state: ENABLED
+D/mali_gralloc(28457): register: id=269000007c1, handle=0xb4000075d97267b0, importpid=-1, gRegisteredHandles=7
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/cn_JavaCronetEngine(28457): using the fallback Cronet Engine implementation. Performance will suffer and many HTTP client features, including caching, will not work.
+W/co.movezy.app(28457): Monitor::Inflate: Install failed 0x2892098
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/co.movezy.app(28457): Monitor::Inflate: Install failed 0x24fd018
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/GMM-SatelliteConnectivity(28457): WIFI  isActiveNetworkSatellite: false  isNetworkDisabledByOfflineModeController: false  activeNetworkInfoIsNull: false
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/DynamiteModule(28457): Local module descriptor class for com.google.android.gms.googlecertificates not found.
+I/DynamiteModule(28457): Considering local module com.google.android.gms.googlecertificates:0 and remote module com.google.android.gms.googlecertificates:7
+I/DynamiteModule(28457): Selected remote version of com.google.android.gms.googlecertificates, version >= 7
+I/Choreographer(28457): Skipped 102 frames!  The application may be doing too much work on its main thread.
+D/mali_gralloc(28457): register: id=269000007c2, handle=0xb4000075d97030b0, importpid=-1, gRegisteredHandles=8
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+E/GoogleApiManager(28457): Failed to get service from broker. 
+E/GoogleApiManager(28457): java.lang.SecurityException: Unknown calling package name 'com.google.android.gms'.
+E/GoogleApiManager(28457): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3078)
+E/GoogleApiManager(28457): 	at android.os.Parcel.createException(Parcel.java:3062)
+E/GoogleApiManager(28457): 	at android.os.Parcel.readException(Parcel.java:3045)
+E/GoogleApiManager(28457): 	at android.os.Parcel.readException(Parcel.java:2987)
+E/GoogleApiManager(28457): 	at com.google.android.gms.common.internal.BaseGmsClient.q(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:197)
+E/GoogleApiManager(28457): 	at m140.crb.run(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:41)
+E/GoogleApiManager(28457): 	at android.os.Handler.handleCallback(Handler.java:958)
+E/GoogleApiManager(28457): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+E/GoogleApiManager(28457): 	at android.os.Looper.loopOnce(Looper.java:205)
+E/GoogleApiManager(28457): 	at android.os.Looper.loop(Looper.java:294)
+E/GoogleApiManager(28457): 	at android.os.HandlerThread.run(HandlerThread.java:67)
+W/GoogleApiManager(28457): Not showing notification since connectionResult is not user-facing: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null, errorResolutionInfo=null}
+W/FlagStore(28457): Unable to update local snapshot for com.google.android.gms.clearcut_client#com.google.android.gms, may result in stale flags.
+W/FlagStore(28457): java.util.concurrent.ExecutionException: m140.gam: 17: 17: API: Phenotype.API is not available on this device. Connection failed with: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null, errorResolutionInfo=null}
+W/FlagStore(28457): 	at m140.hpa.i(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:21)
+W/FlagStore(28457): 	at m140.hpb.s(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:23)
+W/FlagStore(28457): 	at m140.hpa.get(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:394)
+W/FlagStore(28457): 	at m140.hry.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:2)
+W/FlagStore(28457): 	at m140.hqr.i(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:10)
+W/FlagStore(28457): 	at m140.gcz.c(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:1)
+W/FlagStore(28457): 	at m140.gck.run(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:5)
+W/FlagStore(28457): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+W/FlagStore(28457): 	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+W/FlagStore(28457): 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:323)
+W/FlagStore(28457): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+W/FlagStore(28457): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+W/FlagStore(28457): 	at java.lang.Thread.run(Thread.java:1571)
+W/FlagStore(28457): Caused by: m140.gam: 17: 17: API: Phenotype.API is not available on this device. Connection failed with: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null, errorResolutionInfo=null}
+W/FlagStore(28457): 	at m140.gao.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:13)
+W/FlagStore(28457): 	at m140.hox.e(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:3)
+W/FlagStore(28457): 	at m140.hoz.run(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:126)
+W/FlagStore(28457): 	at m140.hpw.execute(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:1)
+W/FlagStore(28457): 	at m140.hpa.h(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:1)
+W/FlagStore(28457): 	at m140.hpa.l(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:93)
+W/FlagStore(28457): 	at m140.hpa.p(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:14)
+W/FlagStore(28457): 	at m140.fxt.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:35)
+W/FlagStore(28457): 	at m140.dav.run(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:10)
+W/FlagStore(28457): 	at m140.hpw.execute(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:1)
+W/FlagStore(28457): 	at m140.daw.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:12)
+W/FlagStore(28457): 	at m140.dbh.b(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:33)
+W/FlagStore(28457): 	at m140.dbn.k(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:20)
+W/FlagStore(28457): 	at m140.dao.run(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:62)
+W/FlagStore(28457): 	at m140.hpw.execute(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:1)
+W/FlagStore(28457): 	at m140.dap.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:8)
+W/FlagStore(28457): 	at m140.dbh.b(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:33)
+W/FlagStore(28457): 	at m140.dbj.c(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:25)
+W/FlagStore(28457): 	at m140.cpz.e(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:7)
+W/FlagStore(28457): 	at m140.cqz.u(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:47)
+W/FlagStore(28457): 	at m140.cqz.f(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:10)
+W/FlagStore(28457): 	at m140.cqz.j(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:167)
+W/FlagStore(28457): 	at m140.crb.run(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:74)
+W/FlagStore(28457): 	at android.os.Handler.handleCallback(Handler.java:958)
+W/FlagStore(28457): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+W/FlagStore(28457): 	at android.os.Looper.loopOnce(Looper.java:205)
+W/FlagStore(28457): 	at android.os.Looper.loop(Looper.java:294)
+W/FlagStore(28457): 	at android.os.HandlerThread.run(HandlerThread.java:67)
+W/FlagStore(28457): Caused by: m140.cox: 17: API: Phenotype.API is not available on this device. Connection failed with: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null, errorResolutionInfo=null}
+W/FlagStore(28457): 	at m140.csj.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:13)
+W/FlagStore(28457): 	at m140.cpz.e(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:3)
+W/FlagStore(28457): 	... 9 more
+I/OpenGLRenderer(28457): Davey! duration=1718ms; Flags=0, FrameTimelineVsyncId=3836771, IntendedVsync=11288949689959, Vsync=11290649719879, InputEventId=-821589304, HandleInputStart=11290660316731, AnimationStart=11290660375308, PerformTraversalsStart=11290660552539, DrawStart=11290662164308, FrameDeadline=11288966356626, FrameInterval=11290659494769, FrameStartTime=11111111, SyncQueued=11290664658346, SyncStart=11290682781385, IssueDrawCommandsStart=11290682878269, SwapBuffers=11290684423385, FrameCompleted=11290685887346, DequeueBufferDuration=32115, QueueBufferDuration=371769, GpuCompleted=11290685887346, SwapBuffersCompleted=11290684942923, DisplayPresentTime=72057628414509145, CommandSubmissionCompleted=11290684423385, 
+D/mali_gralloc(28457): register: id=269000007c3, handle=0xb4000075d9754bf0, importpid=-1, gRegisteredHandles=9
+I/GoogleMapController(28457): Installing custom TextureView driven invalidator.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/WindowOnBackDispatcher(28457): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher(28457): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+E/GoogleApiManager(28457): Failed to get service from broker. 
+E/GoogleApiManager(28457): java.lang.SecurityException: Unknown calling package name 'com.google.android.gms'.
+E/GoogleApiManager(28457): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3078)
+E/GoogleApiManager(28457): 	at android.os.Parcel.createException(Parcel.java:3062)
+E/GoogleApiManager(28457): 	at android.os.Parcel.readException(Parcel.java:3045)
+E/GoogleApiManager(28457): 	at android.os.Parcel.readException(Parcel.java:2987)
+E/GoogleApiManager(28457): 	at com.google.android.gms.common.internal.BaseGmsClient.q(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:197)
+E/GoogleApiManager(28457): 	at m140.crb.run(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:41)
+E/GoogleApiManager(28457): 	at android.os.Handler.handleCallback(Handler.java:958)
+E/GoogleApiManager(28457): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+E/GoogleApiManager(28457): 	at android.os.Looper.loopOnce(Looper.java:205)
+E/GoogleApiManager(28457): 	at android.os.Looper.loop(Looper.java:294)
+E/GoogleApiManager(28457): 	at android.os.HandlerThread.run(HandlerThread.java:67)
+W/GoogleApiManager(28457): Not showing notification since connectionResult is not user-facing: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null, errorResolutionInfo=null}
+W/FlagStore(28457): Unable to update local snapshot for com.google.android.libraries.consentverifier#com.google.android.gms, may result in stale flags.
+W/FlagStore(28457): java.util.concurrent.ExecutionException: m140.gam: 17: 17: API: Phenotype.API is not available on this device. Connection failed with: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null, errorResolutionInfo=null}
+W/FlagStore(28457): 	at m140.hpa.i(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:21)
+W/FlagStore(28457): 	at m140.hpb.s(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:23)
+W/FlagStore(28457): 	at m140.hpa.get(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:394)
+W/FlagStore(28457): 	at m140.hry.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:2)
+W/FlagStore(28457): 	at m140.hqr.i(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:10)
+W/FlagStore(28457): 	at m140.gcz.c(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:1)
+W/FlagStore(28457): 	at m140.gck.run(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:5)
+W/FlagStore(28457): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+W/FlagStore(28457): 	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+W/FlagStore(28457): 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:323)
+W/FlagStore(28457): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+W/FlagStore(28457): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+W/FlagStore(28457): 	at java.lang.Thread.run(Thread.java:1571)
+W/FlagStore(28457): Caused by: m140.gam: 17: 17: API: Phenotype.API is not available on this device. Connection failed with: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null, errorResolutionInfo=null}
+W/FlagStore(28457): 	at m140.gao.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:13)
+W/FlagStore(28457): 	at m140.hox.e(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:3)
+W/FlagStore(28457): 	at m140.hoz.run(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:126)
+W/FlagStore(28457): 	at m140.hpw.execute(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:1)
+W/FlagStore(28457): 	at m140.hpa.h(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:1)
+W/FlagStore(28457): 	at m140.hpa.l(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:93)
+W/FlagStore(28457): 	at m140.hpa.p(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:14)
+W/FlagStore(28457): 	at m140.fxt.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:35)
+W/FlagStore(28457): 	at m140.dav.run(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:10)
+W/FlagStore(28457): 	at m140.hpw.execute(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:1)
+W/FlagStore(28457): 	at m140.daw.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:12)
+W/FlagStore(28457): 	at m140.dbh.b(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:33)
+W/FlagStore(28457): 	at m140.dbn.k(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:20)
+W/FlagStore(28457): 	at m140.dao.run(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:62)
+W/FlagStore(28457): 	at m140.hpw.execute(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:1)
+W/FlagStore(28457): 	at m140.dap.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:8)
+W/FlagStore(28457): 	at m140.dbh.b(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:33)
+W/FlagStore(28457): 	at m140.dbj.c(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:25)
+W/FlagStore(28457): 	at m140.cpz.e(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:7)
+W/FlagStore(28457): 	at m140.cqz.u(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:47)
+W/FlagStore(28457): 	at m140.cqz.f(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:10)
+W/FlagStore(28457): 	at m140.cqz.j(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:167)
+W/FlagStore(28457): 	at m140.crb.run(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:74)
+W/FlagStore(28457): 	at android.os.Handler.handleCallback(Handler.java:958)
+W/FlagStore(28457): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+W/FlagStore(28457): 	at android.os.Looper.loopOnce(Looper.java:205)
+W/FlagStore(28457): 	at android.os.Looper.loop(Looper.java:294)
+W/FlagStore(28457): 	at android.os.HandlerThread.run(HandlerThread.java:67)
+W/FlagStore(28457): Caused by: m140.cox: 17: API: Phenotype.API is not available on this device. Connection failed with: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null, errorResolutionInfo=null}
+W/FlagStore(28457): 	at m140.csj.a(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:13)
+W/FlagStore(28457): 	at m140.cpz.e(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:3)
+W/FlagStore(28457): 	... 9 more
+D/mali_gralloc(28457): register: id=269000007c4, handle=0xb4000075d9757d70, importpid=-1, gRegisteredHandles=10
+I/PlatformViewsChannel(28457): Using legacy platform view rendering strategy.
+D/MapsInitializer(28457): preferredRenderer: null
+D/zzcc    (28457): preferredRenderer: null
+I/Google Android Maps SDK(28457): Google Play services package version: 264531029
+I/Google Android Maps SDK(28457): Google Play services maps renderer version(maps_core): 264320700
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+I/PlatformViewsController(28457): Hosting view in view hierarchy for platform view: 1
+I/PlatformViewsController(28457): PlatformView is using SurfaceProducer backend
+D/mali_gralloc(28457): register: id=269000007c5, handle=0xb4000075d970ea50, importpid=-1, gRegisteredHandles=11
+D/mali_gralloc(28457): register: id=269000007c6, handle=0xb4000075d975de30, importpid=-1, gRegisteredHandles=12
+I/GoogleMapController(28457): Installing custom TextureView driven invalidator.
+D/mali_gralloc(28457): unregister: id=269000007c5, handle=0xb4000075d970ea50, base=0x0, importpid=28457, count:0
+D/mali_gralloc(28457): register: id=269000007c7, handle=0xb4000075d975f930, importpid=-1, gRegisteredHandles=12
+D/mali_gralloc(28457): register: id=269000007c8, handle=0xb4000075d9760350, importpid=-1, gRegisteredHandles=13
+D/mali_gralloc(28457): register: id=269000007c9, handle=0xb4000075d970ea50, importpid=-1, gRegisteredHandles=14
+D/mali_gralloc(28457): register: id=269000007ca, handle=0xb4000075d9763290, importpid=-1, gRegisteredHandles=15
+D/mali_gralloc(28457): register: id=269000007cb, handle=0xb4000075d976ef90, importpid=-1, gRegisteredHandles=16
+D/mali_gralloc(28457): register: id=269000007cc, handle=0xb4000075d9773670, importpid=-1, gRegisteredHandles=17
+D/mali_gralloc(28457): register: id=269000007cd, handle=0xb4000075d9784230, importpid=-1, gRegisteredHandles=18
+D/mali_gralloc(28457): register: id=269000007ce, handle=0xb4000075d9767970, importpid=-1, gRegisteredHandles=19
+E/GoogleApiManager(28457): Failed to get service from broker. 
+E/GoogleApiManager(28457): java.lang.SecurityException: Unknown calling package name 'com.google.android.gms'.
+E/GoogleApiManager(28457): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3078)
+E/GoogleApiManager(28457): 	at android.os.Parcel.createException(Parcel.java:3062)
+E/GoogleApiManager(28457): 	at android.os.Parcel.readException(Parcel.java:3045)
+E/GoogleApiManager(28457): 	at android.os.Parcel.readException(Parcel.java:2987)
+E/GoogleApiManager(28457): 	at com.google.android.gms.common.internal.BaseGmsClient.q(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:197)
+E/GoogleApiManager(28457): 	at m140.crb.run(:com.google.android.gms.policy_maps_core_dynamite@264320701@264320700025.1002406940.1002406940:41)
+E/GoogleApiManager(28457): 	at android.os.Handler.handleCallback(Handler.java:958)
+E/GoogleApiManager(28457): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+E/GoogleApiManager(28457): 	at android.os.Looper.loopOnce(Looper.java:205)
+E/GoogleApiManager(28457): 	at android.os.Looper.loop(Looper.java:294)
+E/GoogleApiManager(28457): 	at android.os.HandlerThread.run(HandlerThread.java:67)
+W/GoogleApiManager(28457): Not showing notification since connectionResult is not user-facing: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null, errorResolutionInfo=null}
+E/FeatureFlagsImplExport(28457): android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package com.android.libcore cannot be found on the device
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+W/ProxyAndroidLoggerBackend(28457): Too many Flogger logs received before configuration. Dropping old logs.
+Lost connection to device.

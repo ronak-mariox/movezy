@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+  body {
+    @apply bg-white text-ink font-sans antialiased;
+  }
+  ::selection {
+    @apply bg-movezy-200 text-ink;
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-movezy-500 to-movezy-600 px-6 py-3 text-sm font-semibold text-white shadow-glow transition hover:brightness-105 focus:outline-none focus-visible:ring-4 focus-visible:ring-movezy-200;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-movezy-300 bg-white px-6 py-3 text-sm font-semibold text-movezy-700 transition hover:bg-movezy-50 focus:outline-none focus-visible:ring-4 focus-visible:ring-movezy-100;
+  }
+  .card {
+    @apply rounded-2xl border border-gray-100 bg-white p-6 shadow-card;
+  }
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.18em] text-movezy-600;
+  }
+  .h2 {
+    @apply text-3xl font-bold tracking-tight text-ink sm:text-4xl;
+  }
+  .lead {
+    @apply text-base leading-relaxed text-muted sm:text-lg;
+  }
+  .field {
+    @apply min-h-11 w-full min-w-0 rounded-xl border border-gray-200 bg-white px-4 py-3 text-base text-ink placeholder:text-gray-400 focus:border-movezy-400 focus:outline-none focus:ring-4 focus:ring-movezy-100;
+  }
+  .journey-link { @apply inline-flex min-h-11 items-center justify-center rounded-lg px-3 py-2 text-sm font-semibold text-movezy-700 hover:bg-movezy-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand; }
+  .prose-policy {
+    overflow-wrap: anywhere;
+  }
+  .prose-policy table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    border-collapse: collapse;
+  }
+  .prose-policy th,
+  .prose-policy td {
+    padding: 0.5rem;
+    border: 1px solid #e5e7eb;
+  }
+  .prose-policy h2 {
+    @apply mt-8 text-xl font-bold text-ink;
+  }
+  .prose-policy h3 {
+    @apply mt-6 text-base font-semibold text-ink;
+  }
+  .prose-policy p,
+  .prose-policy li {
+    @apply mt-3 text-sm leading-relaxed text-gray-700;
+  }
+  .prose-policy ul {
+    @apply list-disc pl-5;
+  }
+}
+
+.mobile-actions { padding-bottom: calc(12px + env(safe-area-inset-bottom, 0px)); }
+@media (max-width: 767px) { .site-shell { padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px)); } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; } }
