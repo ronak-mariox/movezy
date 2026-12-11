@@ -1,0 +1,36 @@
+# Dependencies and build output (all projects)
+node_modules/
+dist/
+dist-ssr/
+dist-demo/
+build/
+.dart_tool/
+coverage/
+
+# Secrets — never commit
+.env
+!.env.example
+!.env.demo
+!.env.production
+*.pem
+*.jks
+*.keystore
+key.properties
+firebase-service-account.json
+*-firebase-adminsdk-*.json
+
+# App binaries
+*.apk
+*.aab
+
+# Logs / OS junk
+*.log
+.DS_Store
+
+# Tool caches
+.dart_cli/
+.gradle/
+.idea/
+.kotlin/
+*.iml
+.cxx/

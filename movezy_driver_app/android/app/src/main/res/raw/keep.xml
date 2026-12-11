@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The booking ring sound is referenced only by name from Dart
+     (RawResourceAndroidNotificationSound('booking_bell')), so tell the
+     release resource shrinker not to strip it. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@raw/booking_bell" />
